@@ -1,0 +1,19 @@
+{
+  "name": "qa-theysaid-evo",
+  "version": "1.0.0",
+  "description": "E2E test suite for evo.dev.theysaid.io — QA interview assessment",
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/login.spec.ts",
+    "test:create-project": "playwright test tests/create-project.spec.ts",
+    "test:teach-ai": "playwright test tests/teach-ai.spec.ts",
+    "test:publish-survey": "playwright test tests/publish-survey.spec.ts",
+    "test:all-parallel": "playwright test --workers=4",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^26.0.0"
+  }
+}
