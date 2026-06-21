@@ -118,4 +118,4 @@ qa-theysaid-evo/
 
 ## Session recording
 > To be added to repository README per assessment step [08].
-> Google Drive link: _(add your recording link here)_
+> Google Drive link: _(https://drive.google.com/file/d/1SffHrCJgsZ7rGkr5WBxyUl81NZudN9OK/view?usp=sharing)_
